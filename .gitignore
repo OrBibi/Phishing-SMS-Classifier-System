@@ -1,0 +1,10 @@
+# Ignore compiled/saved model files
+*.joblib
+
+# Ignore common Python temporary/cache files
+__pycache__/
+*.pyc
+
+# Ignore development environment files (if applicable)
+.venv/
+venv/
